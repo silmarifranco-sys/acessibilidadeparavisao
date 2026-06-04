@@ -1,92 +1,15 @@
-# acessibilidadeparavisao
 Projeto Integrador IFA 2º Trimestre
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Leonardo da Vinci</title>
+LEONARDO DA VINCI
+MONA LISA
 
-<style>
-    *{
-        margin:0;
-        padding:0;
-        box-sizing:border-box;
-        font-family: Arial, sans-serif;
-    }
+A Mona Lisa é a pintura mais famosa de Leonardo da Vinci.
 
-    body{
-        background:#f4f4f4;
-        padding:30px;
-    }
-
-    h1{
-        text-align:center;
-        margin-bottom:30px;
-        color:#333;
-    }
-
-    .container{
-        display:flex;
-        flex-wrap:wrap;
-        justify-content:center;
-        gap:20px;
-    }
-
-    .card{
-        background:white;
-        width:300px;
-        border-radius:15px;
-        overflow:hidden;
-        box-shadow:0 4px 10px rgba(0,0,0,0.2);
-        transition:0.3s;
-    }
-
-    .card:hover{
-        transform:translateY(-5px);
-    }
-
-    .card img{
-        width:100%;
-        height:220px;
-        object-fit:cover;
-    }
-
-    .card-content{
-        padding:15px;
-    }
-
-    .card h2{
-        margin-bottom:10px;
-        color:#444;
-    }
-
-    .card p{
-        color:#666;
-        margin-bottom:10px;
-    }
-
-    .detalhes{
-        display:none;
-        margin-top:10px;
-        color:#444;
-    }
-
-    button{
-        background:#8B4513;
-        color:white;
-        border:none;
-        padding:10px 15px;
-        border-radius:8px;
-        cursor:pointer;
-    }
-
-    button:hover{
-        background:#A0522D;
-    }
-</style>
-</head>
-<body>
+• Produzida entre 1503 e 1519.
+• Está exposta no Museu do Louvre, na França.
+• Conhecida pelo sorriso misterioso.
+• Considerada uma das obras mais importantes da História da Arte.
+Descrição:
+Mulher sentada com cabelos escuros e expressão serena. Ao fundo há uma paisagem com montanhas e rios.
 
 <h1>Leonardo da Vinci e suas Principais Obras</h1>
 
